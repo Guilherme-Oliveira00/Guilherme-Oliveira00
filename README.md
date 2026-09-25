@@ -12,7 +12,7 @@ Meu nome é Guilherme Oliveira, sou formado em Análise e Desenvolvimento de Sis
 
 ## 🚀 Sobre Mim
 
-* 💻 **Foco Atual:** Especialização em **JavaScript e React**, construindo bases sólidas em estilização moderna (CSS Grid, Flexbox e Media Queries) e componentização.
+* 💻 **Foco Atual:** Especialização em **JavaScript, manipulação do DOM e desenvolvimento de interfaces responsivas, construindo bases sólidas em estilização moderna (CSS Grid, Flexbox e Media Queries) e componentização.
 * 🎓 **Background:** Graduado em Análise e Desenvolvimento de Sistemas.
 * 🎯 **Objetivo:** Contribuir com projetos inovadores, aplicar boas práticas de UI/UX e agregar valor em equipes de tecnologia, sempre em busca de aprendizado contínuo.
 
